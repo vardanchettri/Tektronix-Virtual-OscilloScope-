@@ -1,0 +1,9 @@
+Python 3.13 (64-bit)
+NI-VISA 64-bit (USB driver and VISA library for the scope)
+numpy
+pyvisa
+pyvisa-py
+pyusb
+pyqtgraph
+PySide6
+pip install numpy pyvisa pyvisa-py pyusb pyqtgraph PySide6
